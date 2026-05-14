@@ -1,0 +1,218 @@
+/* NAVBAR */
+.navbar {
+    background: linear-gradient(45deg, #ff66a3, #ff99cc);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.navbar a {
+    color: white !important;
+    margin: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* LOGIN */
+.login-box {
+    background: white;
+    border-radius: 20px;
+}
+
+/* BUTTON */
+.btn-pink {
+    background: #ff66a3;
+    color: white;
+}
+
+.btn-pink:hover {
+    background: #ff3385;
+}
+
+/* PAGE */
+/* Container Utama untuk mencegah scrollbar muncul saat animasi */
+#app {
+    overflow-x: hidden;
+}
+
+/* Update Animasi Page */
+.page {
+    display: none;
+    /* Kita gunakan animasi slideIn */
+    animation: slideIn 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* Animasi Masuk: Muncul dari bawah + Sedikit Bergeser + Fade In */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Efek Masuk Halaman */
+.page {
+    display: none;
+    /* Sembunyi dulu */
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.5s ease-out;
+}
+
+/* Class ini akan dipasang via JS saat menu diklik */
+.page.active-page {
+    display: block !important;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Garis Indikator Navbar */
+.nav-indicator {
+    position: absolute;
+    bottom: 5px;
+    height: 3px;
+    background: white;
+    border-radius: 10px;
+    transition: all 0.4s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+    /* Efek membal (bounce) */
+}
+
+/* MENU CARD */
+.card {
+    border-radius: 15px;
+    transition: 0.3s;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+/* HOVER */
+.card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* GAMBAR */
+.card img {
+    height: 150px;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+/* ZOOM IMAGE */
+.card:hover img {
+    transform: scale(1.1);
+}
+
+/* BUTTON ANIMASI */
+.card button {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: 0.3s;
+}
+
+.card:hover button {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* KLIK */
+.card:active {
+    transform: scale(0.95);
+}
+
+/* STATUS CHECKOUT */
+.status-box {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 15px;
+    display: none;
+    animation: fadeIn 0.5s ease;
+}
+
+/* DEVELOPER CARD */
+.dev-card img {
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.dev-card:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+.navbar a {
+    position: relative;
+    color: white !important;
+    margin: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* HOVER */
+.navbar a:hover {
+    transform: scale(1.1);
+}
+
+/* AKTIF (yang diklik) */
+.navbar a.active {
+    color: #fff;
+}
+
+/* GARIS ANIMASI BAWAH */
+.navbar a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 3px;
+    background: white;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #ffe6f0 !important;
+}
+
+.navbar a:hover::after {
+    width: 100%;
+}
+
+/* saat aktif */
+.navbar a.active {
+    background: white;
+    color: #ff66a3 !important;
+    padding: 5px 10px;
+    border-radius: 10px;
+    transform: scale(1.1);
+}
+
+.navbar {
+    position: relative;
+}
+
+.navbar a {
+    position: relative;
+    padding: 5px 10px;
+}
+
+/* GARIS ANIMASI */
+.nav-indicator {
+    position: absolute;
+    bottom: 0;
+    height: 3px;
+    width: 0;
+    background: white;
+    transition: all 0.3s ease;
+}
+
+#info p {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
